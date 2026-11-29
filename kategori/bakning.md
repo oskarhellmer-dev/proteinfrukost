@@ -45,5 +45,7 @@ Förvara proteinbakverk i kylen och värm dem lätt före servering — de blir 
 - [Protein-kanelbullar med kvarg](https://proteinfrukost.se/recept/protein-kanelbullar.md)
 - [Protein-lussekatt med kvarg och saffran](https://proteinfrukost.se/recept/protein-lussekatt.md)
 - [Proteinmuffins med zucchini och kakao](https://proteinfrukost.se/recept/protein-zucchinimuffins.md)
+- [Pepparkaksgranola](https://proteinfrukost.se/recept/pepparkaksgranola.md)
+- [Saffransmuffins med lingon](https://proteinfrukost.se/recept/saffransmuffins-lingon.md)
 
 Källa: https://proteinfrukost.se/kategori/bakning

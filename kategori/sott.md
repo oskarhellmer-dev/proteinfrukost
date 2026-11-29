@@ -45,5 +45,7 @@ Se bara sötsakerna som ett komplement — basen av dagen gör du bäst med ett 
 - [Proteinhavreflarn](https://proteinfrukost.se/recept/protein-havreflarn.md)
 - [Proteinblondie med vit choklad](https://proteinfrukost.se/recept/proteinblondie.md)
 - [Protein vaniljkräm med kvarg](https://proteinfrukost.se/recept/protein-vaniljkram.md)
+- [Julkladdkaka med pepparkakssmak](https://proteinfrukost.se/recept/julkladdkaka.md)
+- [Saffranskladdkaka med vit choklad](https://proteinfrukost.se/recept/saffranskladdkaka-vit-choklad.md)
 
 Källa: https://proteinfrukost.se/kategori/sott

@@ -43,5 +43,6 @@ Har du svårt att hinna äta ordentligt under dagen är ett proteinrikt mellanm�
 - [Protein snacks att ta med](https://proteinfrukost.se/recept/protein-snacks-att-ta-med.md)
 - [Proteinchips i ugn](https://proteinfrukost.se/recept/proteinchips.md)
 - [Protein-chokladdryck (kall)](https://proteinfrukost.se/recept/protein-chokladdryck.md)
+- [Pepparkaksbollar](https://proteinfrukost.se/recept/pepparkaksbollar.md)
 
 Källa: https://proteinfrukost.se/kategori/mellanmal
