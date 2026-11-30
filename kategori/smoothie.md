@@ -36,5 +36,6 @@ För dig som tränar fungerar en proteinsmoothie utmärkt som återhämtningsmå
 - [Jordgubbsproteinsmoothie](https://proteinfrukost.se/recept/jordgubbsproteinsmoothie.md)
 - [Proteinsmoothie utan proteinpulver](https://proteinfrukost.se/recept/proteinsmoothie-utan-proteinpulver.md)
 - [Julsmoothie med pepparkakssmak](https://proteinfrukost.se/recept/julsmoothie.md)
+- [Tropisk proteinsmoothie med mango](https://proteinfrukost.se/recept/tropisk-proteinsmoothie.md)
 
 Källa: https://proteinfrukost.se/kategori/smoothie

@@ -36,5 +36,6 @@ Vill du fylla på proteinet redan till frukost hittar du fler recept bland prote
 - [Proteinrik kycklingpasta med keso](https://proteinfrukost.se/recept/proteinrik-kycklingpasta.md)
 - [Proteinrik sallad med keso och kyckling](https://proteinfrukost.se/recept/proteinrik-sallad-keso-kyckling.md)
 - [Proteinrik kikärtsgryta med kokosmjölk](https://proteinfrukost.se/recept/proteinrik-kikartsgryta.md)
+- [Proteinrik broccolisoppa med keso](https://proteinfrukost.se/recept/proteinrik-broccolisoppa.md)
 
 Källa: https://proteinfrukost.se/kategori/middag

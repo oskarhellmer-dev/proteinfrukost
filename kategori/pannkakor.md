@@ -39,5 +39,6 @@ De flesta recept är klara på 10–15 minuter och går lika bra till vardags so
 - [Proteinrika pannkakor utan ägg](https://proteinfrukost.se/recept/pannkakor-utan-agg.md)
 - [Proteinpannkakor med proteinpulver](https://proteinfrukost.se/recept/proteinpannkakor-proteinpulver.md)
 - [Saffranspannkakor med kvarg](https://proteinfrukost.se/recept/saffranspannkakor-kvarg.md)
+- [Protein-ugnspannkaka med äpple](https://proteinfrukost.se/recept/protein-ugnspannkaka.md)
 
 Källa: https://proteinfrukost.se/kategori/pannkakor

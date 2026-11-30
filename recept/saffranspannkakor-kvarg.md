@@ -2,7 +2,7 @@
 
 Saffran, lingon och en klick vispgrädde — den gotländska julklassikern, fast med kvarg i smeten och betydligt mer protein.
 
-**Protein:** 21 g · **Total tid:** 20 min · **kcal/port.:** 352
+**Protein:** 33 g · **Total tid:** 20 min · **kcal/port.:** 409
 
 ## Om receptet
 Saffranspannkakor är en gotländsk klassiker som traditionellt görs på risgrynsgröt och serveras med vispgrädde och lingonsylt. Den här versionen byter ut risgrynen mot kvarg och havremjöl, vilket gör smeten snabb att vispa ihop och ger betydligt mer protein per portion. Saffran ger den gula färgen och den lite parfymerade smaken som gör rätten omisskännligt julig. Lingonen skär genom gräddens fett och balanserar sötman. Perfekt som adventsfrukost eller lättare juldessert.
@@ -20,10 +20,10 @@ Saffranspannkakor är en gotländsk klassiker som traditionellt görs på risgry
 ## Näringsvärden per portion
 | Näring | Per portion |
 |---|---|
-| Kalorier | 352 kcal |
-| Protein | 21 g |
-| Kolhydrater | 23 g |
-| Fett | 19,8 g |
+| Kalorier | 409 kcal |
+| Protein | 33 g |
+| Kolhydrater | 24 g |
+| Fett | 20,6 g |
 | Fiber | 3,2 g |
 
 ## Vanliga frågor
