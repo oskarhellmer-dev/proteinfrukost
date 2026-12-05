@@ -46,5 +46,6 @@ Har du svårt att hinna äta ordentligt under dagen är ett proteinrikt mellanm�
 - [Pepparkaksbollar](https://proteinfrukost.se/recept/pepparkaksbollar.md)
 - [Hemmagjort proteinjordnötssmör](https://proteinfrukost.se/recept/protein-jordnotssmor.md)
 - [Proteinrik kesodipp med grönsaker](https://proteinfrukost.se/recept/protein-kesodipp.md)
+- [Saffrans-proteinbars med dadlar](https://proteinfrukost.se/recept/saffrans-proteinbars.md)
 
 Källa: https://proteinfrukost.se/kategori/mellanmal

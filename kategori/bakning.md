@@ -48,5 +48,9 @@ Förvara proteinbakverk i kylen och värm dem lätt före servering — de blir 
 - [Pepparkaksgranola](https://proteinfrukost.se/recept/pepparkaksgranola.md)
 - [Saffransmuffins med lingon](https://proteinfrukost.se/recept/saffransmuffins-lingon.md)
 - [Protein-morotskaka med färskostfrosting](https://proteinfrukost.se/recept/protein-morotskaka.md)
+- [Proteinpepparkakor – krispiga med proteinpulver](https://proteinfrukost.se/recept/protein-pepparkakor.md)
+- [LCHF-pepparkakor med mandelmjöl](https://proteinfrukost.se/recept/lchf-pepparkakor.md)
+- [Protein-mjuk pepparkaka med kvarg](https://proteinfrukost.se/recept/protein-mjuk-pepparkaka.md)
+- [Nyttig mjuk pepparkaka med banan](https://proteinfrukost.se/recept/nyttig-mjuk-pepparkaka-banan.md)
 
 Källa: https://proteinfrukost.se/kategori/bakning

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://proteinfrukost.se/</loc><lastmod>2026-11-08</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://proteinfrukost.se/julrecept</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/recept/proteinpannkakor</loc><lastmod>2026-10-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/recept/proteinrik-grot</loc><lastmod>2026-10-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/recept/protein-smoothie</loc><lastmod>2026-10-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -156,6 +157,12 @@
 <url><loc>https://proteinfrukost.se/recept/protein-risifrutti</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/recept/protein-morotskaka</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/recept/proteinrik-broccolisoppa</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/protein-pepparkakor</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/lchf-pepparkakor</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/protein-mjuk-pepparkaka</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/nyttig-mjuk-pepparkaka-banan</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/saffrans-proteinbars</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://proteinfrukost.se/recept/protein-jultryffel</loc><lastmod>2026-10-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://proteinfrukost.se/kategori/pannkakor</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://proteinfrukost.se/kategori/grot</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://proteinfrukost.se/kategori/smoothie</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
