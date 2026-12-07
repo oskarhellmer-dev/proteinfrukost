@@ -37,5 +37,6 @@ Kall gröt är också praktisk: gör tre burkar på söndagen och du har protein
 - [Saffransgröt med havregryn](https://proteinfrukost.se/recept/saffransgrot-havregryn.md)
 - [Pepparkaksgröt](https://proteinfrukost.se/recept/pepparkaksgrot.md)
 - [Protein-quinoagröt med bär](https://proteinfrukost.se/recept/protein-quinoagrot.md)
+- [Protein-mannagrynsgröt med lingon och kanel](https://proteinfrukost.se/recept/protein-mannagrynsgrot.md)
 
 Källa: https://proteinfrukost.se/kategori/grot

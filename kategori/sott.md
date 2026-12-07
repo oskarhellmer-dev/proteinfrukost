@@ -50,5 +50,7 @@ Se bara sötsakerna som ett komplement — basen av dagen gör du bäst med ett 
 - [Protein-bounty med mörk choklad](https://proteinfrukost.se/recept/protein-bounty.md)
 - [Protein-risifrutti med jordgubbssås](https://proteinfrukost.se/recept/protein-risifrutti.md)
 - [Proteinjultryffel med choklad och dadlar](https://proteinfrukost.se/recept/protein-jultryffel.md)
+- [Proteinrik smulpaj med bär](https://proteinfrukost.se/recept/proteinrik-smulpaj.md)
+- [Protein-tapiokapudding med mango](https://proteinfrukost.se/recept/protein-tapiokapudding.md)
 
 Källa: https://proteinfrukost.se/kategori/sott

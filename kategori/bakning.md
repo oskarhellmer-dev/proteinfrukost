@@ -52,5 +52,7 @@ Förvara proteinbakverk i kylen och värm dem lätt före servering — de blir 
 - [LCHF-pepparkakor med mandelmjöl](https://proteinfrukost.se/recept/lchf-pepparkakor.md)
 - [Protein-mjuk pepparkaka med kvarg](https://proteinfrukost.se/recept/protein-mjuk-pepparkaka.md)
 - [Nyttig mjuk pepparkaka med banan](https://proteinfrukost.se/recept/nyttig-mjuk-pepparkaka-banan.md)
+- [Protein-kardemummabullar](https://proteinfrukost.se/recept/protein-kardemummabullar.md)
+- [Proteinbagel](https://proteinfrukost.se/recept/proteinbagel.md)
 
 Källa: https://proteinfrukost.se/kategori/bakning

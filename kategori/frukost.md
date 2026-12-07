@@ -43,5 +43,7 @@ Här samlar vi alla frukostrecept på sajten: pannkakor, gröt, omelett, yoghurt
 - [Fattiga riddare med protein](https://proteinfrukost.se/recept/protein-fattiga-riddare.md)
 - [Overnight oats med pepparkaka](https://proteinfrukost.se/recept/overnight-oats-pepparkaka.md)
 - [Chiapudding med protein och bär](https://proteinfrukost.se/recept/chiapudding-protein.md)
+- [Protein McMuffin med ägg och skinka](https://proteinfrukost.se/recept/protein-mcmuffin.md)
+- [Proteinäggröra med keso](https://proteinfrukost.se/recept/protein-aggrora.md)
 
 Källa: https://proteinfrukost.se/kategori/frukost
