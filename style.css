@@ -498,3 +498,11 @@ footer .copy a:hover{color:#fff}
 .card:hover .buy-btn{background:var(--green-dark)}
 .annons-notis{font-size:.78rem;color:var(--muted);margin:6px 0 0}
 .prod-price{font-size:.85rem;color:var(--muted);margin:2px 0 0}
+
+/* Jul-kategorin framhavd (2026-12) */
+.cats-compact .cat--jul{position:relative;border-color:rgba(155,34,38,.32);background:linear-gradient(180deg,#fffdf9,#fdf4f0)}
+.cats-compact .cat--jul:hover{border-color:rgba(155,34,38,.52)}
+.cats-compact .cat--jul picture{outline:2px solid #9b2226;outline-offset:2px;border-radius:16px;box-shadow:0 10px 26px rgba(155,34,38,.16)}
+.cats-compact .cat--jul:hover picture{box-shadow:0 16px 36px rgba(155,34,38,.26)}
+.cats-compact .cat--jul h3{color:#9b2226}
+.cat--jul .jul-tagg{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:#9b2226;color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
