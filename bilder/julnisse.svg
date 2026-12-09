@@ -9,17 +9,21 @@
   <rect x="68" y="238" width="42" height="14" rx="7" fill="#1b1b18"/>
   <rect x="110" y="238" width="42" height="14" rx="7" fill="#1b1b18"/>
 
-  <!-- vanster arm (dubbel biceps) -->
-  <path d="M90 138 L54 124" stroke="#9b2226" stroke-width="27" stroke-linecap="round"/>
-  <path d="M52 124 L47 92" stroke="#9b2226" stroke-width="22" stroke-linecap="round"/>
-  <circle cx="47" cy="94" r="13" fill="#f9f8f3"/>
-  <circle cx="47" cy="76" r="14" fill="#f3d2b6"/>
+  <!-- vanster arm: dubbel biceps -->
+  <path d="M96 134 L50 120" stroke="#9b2226" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="72" cy="124" r="21" fill="#9b2226"/>
+  <circle cx="64" cy="118" r="15" fill="#9b2226"/>
+  <path d="M50 120 L45 86" stroke="#9b2226" stroke-width="21" stroke-linecap="round"/>
+  <circle cx="45" cy="90" r="13" fill="#f9f8f3"/>
+  <circle cx="45" cy="71" r="15" fill="#f3d2b6"/>
 
-  <!-- hoger arm -->
-  <path d="M130 138 L166 124" stroke="#9b2226" stroke-width="27" stroke-linecap="round"/>
-  <path d="M168 124 L173 92" stroke="#9b2226" stroke-width="22" stroke-linecap="round"/>
-  <circle cx="173" cy="94" r="13" fill="#f9f8f3"/>
-  <circle cx="173" cy="76" r="14" fill="#f3d2b6"/>
+  <!-- hoger arm: dubbel biceps -->
+  <path d="M124 134 L170 120" stroke="#9b2226" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="148" cy="124" r="21" fill="#9b2226"/>
+  <circle cx="156" cy="118" r="15" fill="#9b2226"/>
+  <path d="M170 120 L175 86" stroke="#9b2226" stroke-width="21" stroke-linecap="round"/>
+  <circle cx="175" cy="90" r="13" fill="#f9f8f3"/>
+  <circle cx="175" cy="71" r="15" fill="#f3d2b6"/>
 
   <!-- kropp -->
   <rect x="76" y="120" width="68" height="104" rx="18" fill="#9b2226"/>
