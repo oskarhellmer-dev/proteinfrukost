@@ -45,5 +45,7 @@ Här samlar vi alla frukostrecept på sajten: pannkakor, gröt, omelett, yoghurt
 - [Chiapudding med protein och bär](https://proteinfrukost.se/recept/chiapudding-protein.md)
 - [Protein McMuffin med ägg och skinka](https://proteinfrukost.se/recept/protein-mcmuffin.md)
 - [Proteinäggröra med keso](https://proteinfrukost.se/recept/protein-aggrora.md)
+- [Protein-shakshuka med ägg och keso](https://proteinfrukost.se/recept/protein-shakshuka.md)
+- [Protein-äggmuffins med spenat och fetaost](https://proteinfrukost.se/recept/protein-aggmuffins-spenat.md)
 
 Källa: https://proteinfrukost.se/kategori/frukost

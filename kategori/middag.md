@@ -39,5 +39,7 @@ Vill du fylla på proteinet redan till frukost hittar du fler recept bland prote
 - [Proteinrik broccolisoppa med keso](https://proteinfrukost.se/recept/proteinrik-broccolisoppa.md)
 - [Proteinburrito med kyckling och keso](https://proteinfrukost.se/recept/proteinburrito.md)
 - [Proteinrik fiskgratäng med keso och räkor](https://proteinfrukost.se/recept/proteinrik-fiskgratang-keso.md)
+- [Protein-köttbullar med keso](https://proteinfrukost.se/recept/protein-kottbullar.md)
+- [Protein-lasagne med keso](https://proteinfrukost.se/recept/protein-lasagne.md)
 
 Källa: https://proteinfrukost.se/kategori/middag

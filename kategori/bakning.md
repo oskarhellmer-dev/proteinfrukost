@@ -54,5 +54,6 @@ Förvara proteinbakverk i kylen och värm dem lätt före servering — de blir 
 - [Nyttig mjuk pepparkaka med banan](https://proteinfrukost.se/recept/nyttig-mjuk-pepparkaka-banan.md)
 - [Protein-kardemummabullar](https://proteinfrukost.se/recept/protein-kardemummabullar.md)
 - [Proteinbagel](https://proteinfrukost.se/recept/proteinbagel.md)
+- [Protein-sockerkaka](https://proteinfrukost.se/recept/protein-sockerkaka.md)
 
 Källa: https://proteinfrukost.se/kategori/bakning

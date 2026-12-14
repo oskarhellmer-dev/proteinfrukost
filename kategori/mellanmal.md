@@ -48,5 +48,7 @@ Har du svårt att hinna äta ordentligt under dagen är ett proteinrikt mellanm�
 - [Proteinrik kesodipp med grönsaker](https://proteinfrukost.se/recept/protein-kesodipp.md)
 - [Saffrans-proteinbars med dadlar](https://proteinfrukost.se/recept/saffrans-proteinbars.md)
 - [Protein-pizzasnurror](https://proteinfrukost.se/recept/protein-pizzasnurror.md)
+- [Protein-quesadilla med kyckling och ost](https://proteinfrukost.se/recept/protein-quesadilla.md)
+- [Fyllda ägg med keso och dill](https://proteinfrukost.se/recept/protein-fyllda-agg.md)
 
 Källa: https://proteinfrukost.se/kategori/mellanmal
