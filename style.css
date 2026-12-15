@@ -514,3 +514,33 @@ footer .copy a:hover{color:#fff}
 
 /* Julnisse i julkaklet (2026-12) */
 .cats-compact .cat--jul .julnisse{position:absolute;top:10px;right:10px;width:76px;height:90px;z-index:2;pointer-events:none;filter:drop-shadow(0 6px 14px rgba(27,27,24,.22))}
+
+/* ---------- Pulverväljaren (mörk panel, 2026-12) ---------- */
+.powder{background:var(--green-dark);color:#fff;border-radius:var(--r-lg);padding:44px 44px 10px;
+  position:relative;overflow:hidden;box-shadow:var(--shadow-lg)}
+.powder::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(130% 100% at 100% 0%,rgba(120,196,152,.18),transparent 62%)}
+.powder-head{position:relative;max-width:62ch}
+.powder-head h2{color:#fff;margin-bottom:10px}
+.powder-head p{color:#cfe6da;margin-bottom:30px}
+.powder-list{position:relative;display:grid;grid-template-columns:repeat(3,1fr)}
+.powder-item{display:flex;flex-direction:column;gap:8px;padding:26px 30px 30px;
+  border-top:1px solid rgba(255,255,255,.17);color:#fff;text-decoration:none;
+  transition:background .4s var(--ease),transform .4s var(--ease)}
+.powder-item:hover{text-decoration:none;background:rgba(255,255,255,.06);transform:translateY(-3px)}
+.powder-item:focus-visible{outline:2px solid #bfe6cd;outline-offset:-2px;border-radius:6px}
+.powder-item + .powder-item{border-left:1px solid rgba(255,255,255,.17)}
+.powder-kicker{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.11em;color:#9fd0b1}
+.powder-item h3{font-size:1.375rem;line-height:1.2;letter-spacing:-.02em;color:#fff;margin:0}
+.powder-item p{color:#cfe6da;font-size:.95rem;line-height:1.55;flex:1;margin-bottom:14px}
+.powder-go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem;color:#fff}
+.powder-go svg{transition:transform .4s var(--ease)}
+.powder-item:hover .powder-go{color:#bfe6cd}
+.powder-item:hover .powder-go svg{transform:translateX(5px)}
+
+@media(max-width:900px){
+  .powder{padding:32px 24px 8px}
+  .powder-list{grid-template-columns:1fr}
+  .powder-item{padding:22px 2px 26px}
+  .powder-item + .powder-item{border-left:0}
+}
