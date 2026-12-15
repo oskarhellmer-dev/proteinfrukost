@@ -544,3 +544,25 @@ footer .copy a:hover{color:#fff}
   .powder-item{padding:22px 2px 26px}
   .powder-item + .powder-item{border-left:0}
 }
+
+/* ---------- Guide-rader (ersätter tomma kort, 2026-12) ---------- */
+.refs{display:grid;grid-template-columns:repeat(3,1fr)}
+.ref-item{display:flex;flex-direction:column;gap:8px;padding:24px 26px 28px 0;
+  border-top:2px solid var(--green-dark);color:var(--ink);text-decoration:none;
+  transition:color .35s var(--ease)}
+.ref-item + .ref-item{border-left:1px solid var(--line);padding-left:26px}
+.ref-item:hover{text-decoration:none}
+.ref-item h3{font-size:1.1875rem;line-height:1.25;letter-spacing:-.015em;margin:0;
+  transition:color .35s var(--ease)}
+.ref-item:hover h3{color:var(--green)}
+.ref-item p{color:var(--muted);font-size:.925rem;line-height:1.55;flex:1;margin-bottom:10px}
+.ref-go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:var(--green-dark)}
+.ref-go svg{transition:transform .4s var(--ease)}
+.ref-item:hover .ref-go svg{transform:translateX(5px)}
+.ref-item:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:4px}
+
+@media(max-width:900px){
+  .refs{grid-template-columns:1fr}
+  .ref-item{padding:20px 0 22px}
+  .ref-item + .ref-item{border-left:0}
+}
