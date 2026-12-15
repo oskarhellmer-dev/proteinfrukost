@@ -58,6 +58,10 @@ header{position:sticky;top:0;z-index:50;padding-top:12px;background:transparent;
 .nav ul a.active{color:var(--green-dark)}
 .nav ul a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;
   background:var(--green);border-radius:2px}
+.nav ul a.nav-jul{color:#9B2226;background:rgba(155,34,38,.07);border:1px solid rgba(155,34,38,.3);
+  border-radius:999px;padding:3px 12px;font-weight:700}
+.nav ul a.nav-jul:hover{background:#9B2226;color:#fff;border-color:#9B2226}
+.nav ul a.nav-jul.active::after{display:none}
 .menu-btn{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--green-dark)}
 .search{display:flex;align-items:center}
 .search input{border:1px solid var(--line);background:#fff;border-radius:var(--r-sm);padding:8px 12px;
@@ -180,6 +184,7 @@ footer .copy a:hover{color:#fff}
   .nav ul.open{display:flex}
   .nav ul li{padding:2px 0}
   .nav ul a{display:block;padding:12px 20px;font-size:1rem}
+  .nav ul a.nav-jul{display:inline-block;padding:8px 16px;margin:8px 20px 4px}
   .nav ul a.active::after{display:none}
   .article h1{font-size:1.875rem}
   h2{font-size:1.5rem}
