@@ -13,7 +13,7 @@
 <meta property="og:description" content="Evidensbaserade guider om protein: hur mycket du behöver per dag, vad som räknas som högprotein enligt EU och proteintäthet i frukostingredienser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://proteinfrukost.se/guider">
-<link rel="stylesheet" href="/style.css?v=12">
+<link rel="stylesheet" href="/style.css?v=15">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://proteinfrukost.se/#organisation",
 "name":"Proteinfrukost.se","alternateName":["Proteinfrukost","proteinfrukost.se"],
@@ -60,7 +60,7 @@
     <button class="search-toggle" aria-label="Sök recept" aria-expanded="false">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
     </button>
-    <button class="menu-btn" aria-label="Meny">&#9776;</button>
+    <button class="menu-btn" aria-label="Meny"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <form class="search-panel" action="/sok" method="get" role="search" hidden>
       <input type="search" name="q" placeholder="Sök recept…" aria-label="Sök recept">
     </form>
@@ -69,7 +69,6 @@
 <main class="wrap">
   <section class="hero">
     <div>
-      <span class="hero-badge">Guide</span>
       <h1>Guider om protein</h1>
       <p>Myndighetsrekommendationer, lagstiftning och näringsdata. Det här är underlaget bakom recepten, samlat på tre sidor.</p>
       <p style="margin-top:14px;font-size:.95rem">Osäker på pulvret? <a href="/utrustning"><strong>Se alla guider och produkter &rarr;</strong></a></p>
@@ -89,6 +88,7 @@ EU-förordning 1924/2006 och proteintätheten räknad ur Livsmedelsdatabasen per
 nybörjare, börja med proteinbehovsguiden — den sätter siffrorna i relation till din kroppsvikt och
 träningsmängd. Vill du i stället jämföra ingredienser står energiprocenten för varje vara i
 proteintäthetsguiden, så du ser vilka frukostingredienser som faktiskt bär sitt protein.</p>
+      <h2 class="sr-only">De tre guiderna</h2>
       <div class="cats cats-compact">
       <a class="cat" href="/guider/proteinbehov"><div class="b"><h3>Hur mycket protein behöver du per dag?</h3><p>Behovet räknat enligt NNR 2023, EFSA och muskeluppbyggnadsforskningen, med tabell per kroppsvikt. Därför är 1 g per pund missvisande.</p></div></a>
       <a class="cat" href="/guider/hogprotein"><div class="b"><h3>Vad räknas som högprotein?</h3><p>EU:s lagliga gränser för proteinkälla och högproteinhalt, omräknat till gram. Och varför 1 g per 10 kalorier är dubbelt så strängt som lagen.</p></div></a>
@@ -131,8 +131,8 @@ proteintäthetsguiden, så du ser vilka frukostingredienser som faktiskt bär si
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><h4>Proteinfrukost.se</h4><p>Proteinrika frukostrecept för dig som vill äta gott och mättande.</p></div>
-      <div><h4>Kategorier</h4><ul>
+      <div><h3>Proteinfrukost.se</h3><p>Proteinrika frukostrecept för dig som vill äta gott och mättande.</p></div>
+      <div><h3>Kategorier</h3><ul>
         <li><a href="/kategori/pannkakor">Pannkakor</a></li>
         <li><a href="/kategori/grot">Gröt</a></li>
         <li><a href="/kategori/smoothie">Smoothies</a></li>
@@ -141,12 +141,12 @@ proteintäthetsguiden, så du ser vilka frukostingredienser som faktiskt bär si
         <li><a href="/kategori/middag">Middag</a></li>
         <li><a href="/julrecept">Jul</a></li>
         <li><a href="/guider">Guider</a></li></ul></div>
-      <div><h4>Populärt</h4><ul>
+      <div><h3>Populärt</h3><ul>
         <li><a href="/recept/proteinpannkakor">Proteinpannkakor</a></li>
         <li><a href="/recept/proteinrik-grot">Proteinrik gröt</a></li>
         <li><a href="/recept/protein-smoothie">Proteinsmoothie</a></li></ul></div>
     </div>
-    <div class="newsletter"><h4>Nyhetsbrev</h4><p>Få 5 proteinrika frukostar i veckan — gratis, varje söndag.</p><form data-nl><input type="email" placeholder="Din e-post" aria-label="E-post" required><button class="btn" type="submit">Prenumerera</button><p class="nl-msg" aria-live="polite"></p></form></div>
+    <div class="newsletter"><h3>Nyhetsbrev</h3><p>Få 5 proteinrika frukostar i veckan — gratis, varje söndag.</p><form data-nl><input type="email" placeholder="Din e-post" aria-label="E-post" required><button class="btn" type="submit">Prenumerera</button><p class="nl-msg" aria-live="polite"></p></form></div>
     <div class="copy">© 2026 Proteinfrukost.se · <a href="/om">Om oss</a> · <a href="/integritetspolicy">Integritetspolicy</a> · <a href="/anvandarvillkor">Användarvillkor</a> · <a href="mailto:hej@proteinfrukost.se">Kontakt</a> · Byggd av <a href="https://varmlandswebb.se">Värmlandswebb</a></div>
   </div>
 </footer>
