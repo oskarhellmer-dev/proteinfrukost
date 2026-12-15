@@ -1,6 +1,13 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/recept/proteinpannkakor-proteinpulver",
+      "destination": "/recept/proteinpannkakor",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/bilder/(.*)",

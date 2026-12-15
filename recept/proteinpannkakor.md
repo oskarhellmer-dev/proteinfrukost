@@ -1,37 +1,42 @@
 # Proteinpannkakor med proteinpulver
 
-Fluffiga, mättande och klara på 15 minuter. 25 gram protein per portion — den perfekta starten på dagen.
+Smeten mixas på en minut och ger 23 g protein per portion. Tunna, gyllene pannkakor som passar både frukost och mellanmål.
 
-**Protein:** 25 g · **Total tid:** 15 min · **kcal/port.:** 340
+**Protein:** 23 g · **Total tid:** 10 min · **kcal/port.:** 226
+
+## Om receptet
+Det här är den mest grundläggande proteinpannkakan och den som alltid fungerar: ägg, havregryn, mjölk och en skopa proteinpulver som mixas slät. Havregrynen ger kolhydrater och fibrer, ägget binder smeten och proteinpulvret lyfter proteinet till 23 g per portion. Genom att mixa smeten slipper du gryniga pannkakor — havregrynen finfördelas helt. Stek tunna pannkakor på medelvärme, precis som svenska plättar, och låt smeten vila några minuter innan första laggen. Servera med bär, en klick kvarg eller en tunn sylt. Enkelt, billigt och redo på tio minuter.
 
 ## Ingredienser
 
 ## Så gör du
 
+## Tips och variationer
+- Vill du ha sötare pannkakor? Välj ett vanilj- eller chokladproteinpulver, eller tillsätt en halv mosad banan i smeten.
+- Bakpulvret gör pannkakorna fluffigare — hoppa inte över det, men använd gärna en extra nypa om smeten känns tung.
+- Stek alla pannkakor och förvara dem i kylen, då har du frukost flera morgnar framåt. Värm i brödrosten eller mikron.
+- Proteinpulvret kan bytas mot kvarg om du vill undvika pulver — rör då ner två matskedar extra mjölk så smeten inte blir för tjock.
+
 ## Näringsvärden per portion
 | Näring | Per portion |
 |---|---|
-| Kalorier | 340 kcal |
-| Protein | 25 g |
-| Kolhydrater | 28 g |
-| Fett | 12 g |
-| Fiber | 5 g |
+| Kalorier | 226 kcal |
+| Protein | 22,8 g |
+| Kolhydrater | 15,9 g |
+| Fett | 8,4 g |
+| Fiber | 2 g |
 
 ## Vanliga frågor
-**Kan man göra proteinpannkakor utan proteinpulver?**
+**Hur många pannkakor blir det?**
 
-Ja. Ersätt proteinpulvret med 1 dl kvarg, keso eller grekisk yoghurt. Du får fortfarande ett högt proteininnehåll och en krämig konsistens.
+Ungefär 6–8 tunna pannkakor, alltså två portioner. Antalet beror på hur stora laggar du steker.
 
-**Varför blir mina proteinpannkakor torra?**
+**Kan jag hoppa över proteinpulvret?**
 
-Proteinpulver drar åt sig vätska. Tillsätt ½ dl extra mjölk och låt smeten vila några minuter innan du steker.
+Ja, men då sjunker proteinet till cirka 15 g per portion. Tillsätt då en extra skopa kvarg eller ett ägg.
 
-**Kan man förbereda smeten kvällen innan?**
+**Varför blir mina pannkakor gryniga?**
 
-Absolut — ställ smeten i kylen över natten. Rör om lätt före stekning och tillsätt en skvätt mjölk om den tjocknat för mycket.
-
-**Hur mycket protein är det i pannkakorna?**
-
-Ungefär 25 gram protein per portion med proteinpulver, eller ca 20 gram om du använder kvarg istället.
+Smeten har inte mixats tillräckligt eller fått vila. Mixa slätt och låt den svälla några minuter före stekning.
 
 Källa: https://proteinfrukost.se/recept/proteinpannkakor

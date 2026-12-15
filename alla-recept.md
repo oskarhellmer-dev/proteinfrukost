@@ -121,7 +121,6 @@ Samtliga recept på Proteinfrukost.se.
 - [Proteinpannkakor med banan](https://proteinfrukost.se/recept/proteinpannkakor-banan.md)
 - [Proteinpannkakor med keso](https://proteinfrukost.se/recept/proteinpannkakor-keso.md)
 - [Proteinpannkakor med kvarg](https://proteinfrukost.se/recept/proteinpannkakor-kvarg.md)
-- [Proteinpannkakor med proteinpulver](https://proteinfrukost.se/recept/proteinpannkakor-proteinpulver.md)
 - [Proteinpannkakor utan mjöl](https://proteinfrukost.se/recept/proteinpannkakor-utan-mjol.md)
 - [Proteinpannkakor utan proteinpulver (med keso) – 22 g protein](https://proteinfrukost.se/recept/proteinpannkakor-utan-proteinpulver.md)
 - [Proteinpizza med keso och skinka](https://proteinfrukost.se/recept/proteinpizza.md)
