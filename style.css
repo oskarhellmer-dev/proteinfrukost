@@ -566,3 +566,46 @@ footer .copy a:hover{color:#fff}
   .ref-item{padding:20px 0 22px}
   .ref-item + .ref-item{border-left:0}
 }
+
+/* ---------- Utskrift: kompakt recept på ett A4 (2026-12) ---------- */
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff!important}
+  header,footer,.newsletter,nav,.skip-link,.menu-btn,.search-toggle,.search-panel,
+  .print-wrap,.faq,.tip,.ing-note,.annons-notis,.seo-text,.pillar{display:none!important}
+  main > *:not(.article){display:none!important}
+  .wrap{max-width:100%;padding:0;margin:0}
+  .article{max-width:100%;font-size:10.5pt;line-height:1.4;color:#000}
+  .article > picture,.article img{display:none!important}
+  .article h1{font-size:19pt;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+  .article .tag{font-size:8pt;letter-spacing:.1em;margin:0 0 2px}
+  .article .lead{font-size:10.5pt;line-height:1.4;color:#333;margin:0 0 8px;max-width:100%}
+  .facts{display:flex;flex-wrap:wrap;gap:4px 18px;border:1px solid #b9b9b9;border-radius:4px;
+    padding:6px 10px;margin:0 0 10px;font-size:9.5pt;break-inside:avoid}
+  .fact{display:flex;gap:5px;align-items:baseline;padding:0;border:0}
+  .fact b{color:#000;font-weight:700}
+  .fact .serv{font-size:9pt}
+  .article h2{font-size:12pt;margin:10px 0 4px;break-after:avoid;letter-spacing:0}
+  .article h2:has(+ .faq),.article h2:has(+ .tips),
+  .article h2:has(+ p:not(.ing-note)){display:none!important}
+  .article .tips,.article h2 + p:not(.ing-note){display:none!important}
+  .ing-list{column-count:2;column-gap:20px;margin:0 0 6px;padding:0}
+  .ing-list li{break-inside:avoid;border:0!important;padding:1px 0!important;margin:0}
+  .ing-list label{font-size:10pt;line-height:1.35;gap:7px;padding:0!important}
+  .ing-list input[type=checkbox]{width:9px;height:9px;margin-top:4px;border:1px solid #333;border-radius:2px}
+  .pp-box{display:block;border:0;background:none;padding:0;margin:4px 0 0;font-size:9pt;color:#444}
+  .pp-box .t{display:inline;font-size:9pt}
+  .pp-box .t strong{display:inline;font-weight:600}
+  .pp-box .t span,.pp-box a.pp-cta{display:none!important}
+  .steps{margin:0;padding:0 0 0 2px;list-style:none}
+  .steps li{break-inside:avoid;margin:0 0 4px!important;padding:0 0 0 20px!important;font-size:10pt;line-height:1.38;position:relative}
+  .steps li::before{position:absolute;left:0;top:0;width:14px;height:14px;font-size:8pt;line-height:14px;
+    text-align:center;border-radius:50%;background:#000!important;color:#fff!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .steps li strong,.steps li b{display:inline}
+  .nutri{width:100%;border-collapse:collapse;font-size:9.5pt;margin:0;break-inside:avoid}
+  .nutri th,.nutri td{border:1px solid #ccc;padding:2px 8px;text-align:left}
+  .nutri th{background:#eee;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .article{orphans:3;widows:3}
+  .article::after{content:"proteinfrukost.se";display:block;margin-top:12px;padding-top:6px;border-top:1px solid #d5d5d5;font-size:8pt;letter-spacing:.04em;color:#666}
+}
